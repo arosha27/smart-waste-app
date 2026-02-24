@@ -1,5 +1,12 @@
+# Ignore model folder inside backend
+backend/model/
+
+# Ignore specific model file
+*.keras
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
+model/
 *.py[codz]
 *$py.class
 
@@ -136,6 +143,7 @@ celerybeat.pid
 
 # Environments
 .env
+*.keras
 .envrc
 .venv
 env/
