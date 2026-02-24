@@ -1,5 +1,6 @@
 # Ignore model folder inside backend
 backend/model/
+notebook/waste-classification-resnet50-94-accuracy.ipynb
 
 # Ignore specific model file
 *.keras
